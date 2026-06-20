@@ -10,5 +10,5 @@ db.exec(`
   )
 `);
 
-console.log('Conectado ao banco de dados SQLite.');
+console.log('\x1b[32m%s\x1b[0m', 'Conectado ao banco de dados SQLite.');
 module.exports = db;
