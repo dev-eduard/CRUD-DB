@@ -1,0 +1,14 @@
+{
+  "name": "crud-db",
+  "version": "1.0.0",
+  "description": "API REST simples para gerenciamento de usuários utilizando Node.js, Express e SQLite através da biblioteca `better-sqlite3`.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "dev-eduard",
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.2.1"
+  }
+}
